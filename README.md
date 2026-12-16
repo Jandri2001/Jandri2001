@@ -21,7 +21,7 @@ A building renovation company already prepared its quotes in Excel, so I put the
 `VBA` `Groq API` `Llama 3.3` · Client work, private code
 
 ### 🎮 [Multiplayer shooter](https://github.com/Jandri2001/unity-photon-shooter)
-Players join the same online room and shoot each other. The README explains how a hit travels from one screen to the other, and a bug I fixed along the way.
+Players join the same online room and shoot each other. The README explains how a hit travels from one screen to the other, and two bugs I fixed along the way.
 
 `Unity` `C#` `Photon` · [See the code](https://github.com/Jandri2001/unity-photon-shooter)
 
