@@ -20,6 +20,11 @@ A building renovation company already prepared its quotes in Excel, so I put the
 
 `VBA` `Groq API` `Llama 3.3` · Client work, private code
 
+### 🎬 [AI short video generator](https://github.com/Jandri2001/ai-video-generator)
+It turns a topic into a short vertical video, with a script, voice-over, illustrations and subtitles, and then publishes it on Instagram. It checks the sources of the script and stops before spending more than the limit I set.
+
+`Python` `Claude` `Azure Speech` `ffmpeg` · [See the code](https://github.com/Jandri2001/ai-video-generator)
+
 ### 🎮 [Multiplayer shooter](https://github.com/Jandri2001/unity-photon-shooter)
 Players join the same online room and shoot each other. The README explains how a hit travels from one screen to the other, and two bugs I fixed along the way.
 
