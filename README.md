@@ -25,6 +25,11 @@ It turns a topic into a short vertical video, with a script, voice-over, illustr
 
 `Python` `Claude` `Azure Speech` `ffmpeg` · [See the code](https://github.com/Jandri2001/ai-video-generator)
 
+### 🔐 [Failed login detector](https://github.com/Jandri2001/failed-login-detector)
+It reads a login log and warns when one address fails too many times in a minute, which can be a brute-force attack. A small learning project, written with an AI assistant.
+
+`Python` · [See the code](https://github.com/Jandri2001/failed-login-detector)
+
 ### 🎮 [Multiplayer shooter](https://github.com/Jandri2001/unity-photon-shooter)
 Players join the same online room and shoot each other. The README explains how a hit travels from one screen to the other, and two bugs I fixed along the way.
 
