@@ -13,10 +13,12 @@ It answers the phone in Catalan, Spanish or English, reads the details back and 
 
 **The bug that taught me the most:** just after midnight in Barcelona, "today" was saved as the previous day, because the server worked in UTC. Now I check dates with tests.
 
+I designed the conversation and the architecture; an AI coding assistant wrote the code.
+
 `Node.js` `Claude` `Twilio` `Supabase` · Prototype, private code
 
 ### 📊 AI inside Excel
-A building renovation company already prepared its quotes in Excel, so I put the AI there instead of asking the team to learn a new app. It suggests the material cost of each line.
+A building renovation company already prepared its quotes in Excel, so I put the AI there instead of asking the team to learn a new app. It suggests the material cost of each line. I designed the solution and used an AI coding assistant to write the macro.
 
 `VBA` `Groq API` `Llama 3.3` · Client work, private code
 
@@ -36,7 +38,7 @@ Players join the same online room and shoot each other. The README explains how 
 `Unity` `C#` `Photon` · [See the code](https://github.com/Jandri2001/unity-photon-shooter)
 
 ### ⚖️ Argunate
-A social network that helps people choose between two options. It was my diploma's final project, in a team of four, and I programmed the web version.
+A social network that helps people choose between two options. It was my diploma's final project: the four of us programmed it without AI, and I worked on the web version.
 
 `PHP` `MySQL` · Private code
 
